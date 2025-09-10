@@ -22,6 +22,13 @@ When the _number row_ setting is disabled, the top line of the _symbols_ layout 
 - The "**Number row**" is a single row layout that's shown only when number row is enabled in _Preferences_.
 - "**Emoji bottom row / Clipboard bottom row**" are the single row layouts shown in the emoji and clipboard views.
 
+## Special Layout Features
+
+### FN Key Layouts
+HeliBoard supports **FN (Function) key** layouts that allow laptop-like functionality where certain keys have different behavior when the FN key is active. This enables features like vim-style navigation (hjkl → arrow keys), function key access (F1-F12), and custom key mappings.
+
+For comprehensive information about creating and using FN key layouts, see: **[FN Key Layouts](FN-Key-Layouts.md)**
+
 # What a JSON file looks like for Heliboard?
 
 - The JSON file:
