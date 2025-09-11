@@ -162,6 +162,7 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
 #### Main Layout (fortyhacker_terminal.json)
 ```json
 [
+  // FIRST ROW
   [
     { "$": "case_selector", "lower": { "label": "`" }, "upper": { "label": "~" } },
     { "$": "case_selector", "lower": { "label": "1" }, "upper": { "label": "!" } },
@@ -177,8 +178,8 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
     { "$": "case_selector", "lower": { "label": "-" }, "upper": { "label": "_" } },
     { "$": "case_selector", "lower": { "label": "=" }, "upper": { "label": "+" } }
   ],
+  // SECOND ROW
   [
-    { "label": "Tab", "code": -10001, "width": 0.15 },
     {
       "$": "fn_selector",
       "normal": { "label": "q" },
@@ -233,8 +234,9 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
     { "$": "case_selector", "lower": { "label": "]" }, "upper": { "label": "}" } },
     { "$": "case_selector", "lower": { "label": "\\" }, "upper": { "label": "|" } }
   ],
+  // THIRD ROW
   [
-    { "code": -5, "label": "FN", "width": 0.15 },
+    { "label": "FN", "code": -5, "width": 0.15 },
     {
       "$": "fn_selector",
       "normal": { "label": "a" },
@@ -276,6 +278,7 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
     { "$": "case_selector", "lower": { "label": "'" }, "upper": { "label": "\"" } },
     { "label": "action", "width": 0.15 }
   ],
+  // FOURTH ROW
   [
     { "label": "shift", "width": 0.15 },
     { "label": "z" },
@@ -287,8 +290,7 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
     { "label": "m" },
     { "$": "case_selector", "lower": { "label": "," }, "upper": { "label": "<" } },
     { "$": "case_selector", "lower": { "label": "." }, "upper": { "label": ">" } },
-    { "$": "case_selector", "lower": { "label": "/" }, "upper": { "label": "?" } },
-    { "label": "delete", "width": 0.1 }
+    { "$": "case_selector", "lower": { "label": "/" }, "upper": { "label": "?" } }
   ]
 ]
 ```
@@ -297,13 +299,12 @@ A terminal-optimized layout based on the 40% mechanical keyboard layout with num
 ```json
 [
   [
-    { "code": -10017, "label": "ESC", "width": 0.08 },
+    { "label": "ESC", "code": -10017, "width": 0.08 },
+    { "label": "Tab", "code": -10001, "width": 0.15 },
+    { "label": "ctrl", "code": -10044, "width": 0.08 },
     { "label": "alt", "code": -10046, "width": 0.08 },
     { "label": "space", "width": -1 },
-    { "code": -21, "label": "←", "width": 0.08 },
-    { "code": -24, "label": "↓", "width": 0.08 },
-    { "code": -23, "label": "↑", "width": 0.08 },
-    { "code": -22, "label": "→", "width": 0.08 }
+    { "label": "delete", "width": 0.1 }
   ]
 ]
 ```
